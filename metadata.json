@@ -1,0 +1,10 @@
+{
+  "name": "Aether AI Study Planner",
+  "description": "Premium glassmorphic AI-powered study dashboard, featuring calendar generation, Pomodoro focus spaces, Spaced Repetition, DSA planners, and an active voice coach.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
